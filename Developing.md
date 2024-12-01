@@ -1,33 +1,33 @@
+See also the [**Contribution guide**](https://github.com/Manim-Notebook/manim-notebook/blob/main/CONTRIBUTING.md).
 
-## Local Development
+Prerequisite: install the VSCode Extension Manager CLI: `vsce` (`npm install -g vsce`)
 
-Prerequisite: install `vsce` (`npm i -g vsce`)
+## Preview local extension changes
 
-**Install locally**
+See also [the VSCode Getting started docs](https://code.visualstudio.com/api/get-started/your-first-extension#developing-the-extension).
 
-After making changes:
+- Open any file of Manim Notebook, e.g. `extension.ts`.
+- Press `F5` to build and run. A new VSCode window should open.<br>
+  (or: `Ctrl/Cmd + Shift + d` -> `Run Extension`)  
+  (or: `Ctrl/Cmd + Shift + p` -> `Debug: Start Debugging`)
+- After extension code changes: in the newly opened window: `Ctrl/Cmd + Shift + p` -> `Reload Window`
 
-1. Bump the version in `package.json`
-2. `vsce package` (select `y`; a `.vsix` file will be created) 
-3. `cmd+shift+p` -> "Extensions: Install from VSIX" > select the `.vsix` file
-4. reload window
 
-<br />
+## Package the extension
 
----
+In most situations, you won't need this workflow.
 
-[Alternative](https://code.visualstudio.com/api/get-started/your-first-extension):
+- Bump the version in `package.json`
+- `vsce package` (select `y`; a `.vsix` file will be created)
 
-- open `src/extension.ts`
-- to run the extension in a new window: `F5`  
-    (or: `cmd+shift+d` -> `Run Extension`)  
-    (or: `cmd+shift+p` -> `Debug: Start Debugging`)
-- after extension code changes: in that opened window: `cmd+shift+p` -> `Reload Window`
+You can then install the extension from this package file:
+- `Ctrl/Cmd + Shift + p` -> `Extensions: Install from VSIX` > select the `.vsix` file
+- Reload window
 
-<br />
 
----
+## Publish Manim Notebook
 
-To publish, bump the version in `package.json` and 
+See the respective [VSCode extension publishing guide](https://code.visualstudio.com/api/working-with-extensions/publishing-extension). In summary,
 
-`vsce publish`
+- Bump the version in `package.json`
+- `vsce publish`
