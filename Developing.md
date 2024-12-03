@@ -31,3 +31,5 @@ See the respective [VSCode extension publishing guide](https://code.visualstudio
 
 - Bump the version in `package.json`
 - `vsce publish`
+
+Or also see [Auto-increment the extension version](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#autoincrement-the-extension-version), e.g. using `vsce publish minor` or `vsce publish 1.1.0` etc.
