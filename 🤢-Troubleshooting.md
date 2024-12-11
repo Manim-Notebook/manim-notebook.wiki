@@ -5,7 +5,7 @@ Before opening a new issue:
 
 ## 📜 Record Log File
 
-To analyze your problem, we need a **log file** from you (in most situations). Here is how to record one:
+To analyze your problem, we need a **log file** from you. Here is how to record one:
 
   - Open the command palette `Ctrl/Cmd + Shift + P`<br>and use the command `Manim Notebook: Record Log File`.
   - Then set the log level by searching for `Manim Notebook` and selecting `Trace`.
