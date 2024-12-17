@@ -1,7 +1,5 @@
 See also the [**Contribution guide**](https://github.com/Manim-Notebook/manim-notebook/blob/main/CONTRIBUTING.md).
 
-Prerequisite: install the VSCode Extension Manager CLI: `vsce` (`npm install -g vsce`)
-
 ## Preview local extension changes
 
 See also [the VSCode Getting started docs](https://code.visualstudio.com/api/get-started/your-first-extension#developing-the-extension).
@@ -30,6 +28,6 @@ You can then install the extension from this package file:
 See the respective [VSCode extension publishing guide](https://code.visualstudio.com/api/working-with-extensions/publishing-extension). In summary,
 
 - Bump the version in `package.json`
-- `vsce publish`
+- `vsce publish` (you might have to install the VSCode Extension Manager CLI via `npm install -g vsce`)
 
 Or also see [Auto-increment the extension version](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#autoincrement-the-extension-version), e.g. using `vsce publish minor` or `vsce publish 1.1.0` etc.
