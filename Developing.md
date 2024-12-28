@@ -17,7 +17,9 @@ Then to preview the extension, see [the VSCode Getting started docs](https://cod
 
 ## ❇️ Testing
 
-
+- Tests run through as GitHub Actions on every PR (TODO set this up).
+- Locally, you will probably want to debug a failing test. Replace `it()` by `it.only()` for your desired test (e.g. the failing one), then use our preconfigured launch config: `Ctrl/Cmd + Shift + d -> Test Extension`. This will open a new VSCode instance where the tests is run through. Tests have access to the usual VSCode API. See the output of the test in the host window under the `Debug Console`.
+- We haven't yet found a way to integrate our setup with the [VSCode extension test runner](https://github.com/microsoft/vscode-extension-test-runner) since it has some shortcomings compared to a custom runner setup inspired by the [VSCode testing guide](https://code.visualstudio.com/api/working-with-extensions/testing-extension#advanced-setup-your-own-runner).
 
 
 ## 🎁 Publish to the Marketplace
