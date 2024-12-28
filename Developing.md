@@ -1,29 +1,26 @@
 See also the [**Contribution guide**](https://github.com/Manim-Notebook/manim-notebook/blob/main/CONTRIBUTING.md).
 
-## Preview local extension changes
 
-See also [the VSCode Getting started docs](https://code.visualstudio.com/api/get-started/your-first-extension#developing-the-extension).
+## 🎈 Installation
+
+If you want to work on the code of the Manim Notebook extension, follow these steps:
+- Fork the repo via the GitHub UI, then clone it via `git`. Make sure to keep your fork up to date with our `main` branch.
+- Recommended: Set up a GPG key to sign your commits ([Generate one](https://docs.github.com/en/authentication/managing-commit-signature-verification/generating-a-new-gpg-key) and [tell Git about it](https://docs.github.com/en/authentication/managing-commit-signature-verification/telling-git-about-your-signing-key)).
+- Install npm dependencies: `npm install`.
+- Install [recommended](https://code.visualstudio.com/docs/editor/extension-marketplace#_recommended-extensions) VSCode extensions.
+
+Then to preview the extension, see [the VSCode Getting started docs](https://code.visualstudio.com/api/get-started/your-first-extension#developing-the-extension).
 
 - Open any file of Manim Notebook, e.g. `extension.ts`.
-- Press `F5` to build and run. A new VSCode window should open.<br>
-  (or: `Ctrl/Cmd + Shift + d` -> `Run Extension`)  
-  (or: `Ctrl/Cmd + Shift + p` -> `Debug: Start Debugging`)
-- After extension code changes: in the newly opened window: `Ctrl/Cmd + Shift + p` -> `Reload Window`
+- Press `F5` to build and run. A new VSCode window should open. (or: `Ctrl/Cmd + Shift + d` -> `Run Extension`) 
+- After you make more changes, you have to reload the extension window (VSCode does not yet offer a hot reload mechanism here): `Ctrl/Cmd + Shift + p` -> `Reload Window`
+
+## ❇️ Testing
 
 
-## Package the extension
-
-In most situations, you won't need this workflow.
-
-- Bump the version in `package.json`
-- `vsce package` (select `y`; a `.vsix` file will be created)
-
-You can then install the extension from this package file:
-- `Ctrl/Cmd + Shift + p` -> `Extensions: Install from VSIX` > select the `.vsix` file
-- Reload window
 
 
-## Publish Manim Notebook
+## 🎁 Publish to the Marketplace
 
 See the respective [VSCode extension publishing guide](https://code.visualstudio.com/api/working-with-extensions/publishing-extension). In summary,
 
@@ -31,3 +28,12 @@ See the respective [VSCode extension publishing guide](https://code.visualstudio
 - `vsce publish` (you might have to install the VSCode Extension Manager CLI via `npm install -g vsce`)
 
 Or also see [Auto-increment the extension version](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#autoincrement-the-extension-version), e.g. using `vsce publish minor` or `vsce publish 1.1.0` etc.
+
+You can also manually package the extension, although you will probably not need this workflow:
+
+- Bump the version in `package.json`
+- `vsce package` (select `y`; a `.vsix` file will be created)
+
+You can then install the extension from this package file:
+- `Ctrl/Cmd + Shift + p` -> `Extensions: Install from VSIX` > select the `.vsix` file
+- Reload window
