@@ -21,6 +21,7 @@ Then to preview the extension, see [the VSCode Getting started docs](https://cod
 - Locally, you will probably want to debug a failing test. Replace `it()` by `it.only()` for your desired test (e.g. the failing one), then use our preconfigured launch config: `Ctrl/Cmd + Shift + d -> Test Extension`. This will open a new VSCode instance where the tests is run through. Tests have access to the usual VSCode API. See the output of the test in the host window under the `Debug Console`.
 - We haven't yet found a way to integrate our setup with the [VSCode extension test runner](https://github.com/microsoft/vscode-extension-test-runner) since it has some shortcomings compared to a custom runner setup inspired by the [VSCode testing guide](https://code.visualstudio.com/api/working-with-extensions/testing-extension#advanced-setup-your-own-runner).
 
+_Tip to speed up your testing workflow_: the moment you ran the tests via the debug configuration at least once, go to `.vscode/launch.json` and comment out the `preLaunchTask`. This pre-launch task will install Manim and indeed skips this installation if it detects that it is already set up. However, even this detection still takes some time, so you might want to disable the installation entirely.
 
 ## 🎁 Publish to the Marketplace
 
