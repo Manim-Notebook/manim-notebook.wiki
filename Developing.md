@@ -1,6 +1,5 @@
 See also the [**Contribution guide**](https://github.com/Manim-Notebook/manim-notebook/blob/main/CONTRIBUTING.md).
 
-
 ## 🎈 Installation
 
 If you want to work on the code of the Manim Notebook extension, follow these steps:
@@ -14,6 +13,12 @@ Then to preview the extension, see [the VSCode Getting started docs](https://cod
 - Open any file of Manim Notebook, e.g. `extension.ts`.
 - Press `F5` to build and run. A new VSCode window should open. (or: `Ctrl/Cmd + Shift + d` -> `Run Extension`) 
 - After you make more changes, you have to reload the extension window (VSCode does not yet offer a hot reload mechanism here): `Ctrl/Cmd + Shift + p` -> `Reload Window`
+
+## Linting
+
+In VSCode, linting of `.ts` files should work out of the box if you followed the above installation guide.
+<br>In particular, you should have run `npm install` and installed our recommended VSCode extensions (which includes the _eslint_ extension).
+<br>In the CI/CD pipeline (GitHub Actions), we run `npx eslint --config ./.config/eslint.mjs` with some further options, see `.github/workflows/linter.yml`.
 
 ## ❇️ Testing
 
