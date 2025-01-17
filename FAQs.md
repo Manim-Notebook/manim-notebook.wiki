@@ -1,4 +1,4 @@
-### 🎈 What are these names: ManimGL vs. ManimCE vs. Manim
+### 🎈 What are all these names? ManimGL vs. ManimCE vs. Manim
 
 - [_Manim_](https://github.com/3b1b/manim) is the animation engine for explanatory math videos written in Python by [3Blue1Brown](https://www.youtube.com/3Blue1Brown).
 - [_ManimCE_](https://github.com/manimCommunity/manim) is the Manim **C**ommunity **E**dition, which was originally forked from 3Blue1Brown's main repo and is now independently maintained.
@@ -8,7 +8,7 @@
 
 To install the latest version of Manim follow the steps in our Readme, i.e. open the command palette (`Ctrl/Cmd + Shift + P`) and search for `Manim Notebook: Open Walkthrough`. The walkthrough will show you all necessary steps.
 
-### 🎈 Why don't you support ManimCE (Manim Community Edition)
+### 🎈 Why don't you support ManimCE (Manim Community Edition)?
 
 I've used ManimCE beforehand and the community over there greatly improved the dev experience, e.g. CI/CD pipeline integration, proper docstrings, better documentation, overall better code quality etc. That's for the dev side of things.
 
