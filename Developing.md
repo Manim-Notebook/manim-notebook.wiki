@@ -2,6 +2,8 @@
 
 We welcome contributions for bug fixes and even new features to this extension. However, we'd like to discuss it first in an issue with you, to see if your idea aligns with our approach and what we have in mind. Sometimes fixes also need to be made upstream at [Manim](https://github.com/3b1b/manim).
 
+Furthermore, note that we are just a small team, so don't expect fast response times. We're doing this in our free time and don't get paid for this.
+
 1. Fork the repository and clone this fork
 2. Create a new branch: `git checkout -b feature/your-feature-name`
 3. Make your changes (see the installation guide down below)
