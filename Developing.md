@@ -1,4 +1,16 @@
-See also the [**Contribution guide**](https://github.com/Manim-Notebook/manim-notebook/blob/main/CONTRIBUTING.md).
+## Contributing
+
+We welcome contributions for bug fixes and even new features to this extension. However, we'd like to discuss it first in an issue with you, to see if your idea aligns with our approach and what we have in mind. Sometimes fixes also need to be made upstream at [Manim](https://github.com/3b1b/manim).
+
+1. Fork the repository and clone this fork
+2. Create a new branch: `git checkout -b feature/your-feature-name`
+3. Make your changes (see the installation guide down below)
+4. Commit your changes: `git commit -m "Add your commit message"`
+5. Push to the branch on your fork: `git push origin feature/your-feature-name`
+6. Open a Pull Request
+
+If you've followed the installation guide down below, linting should also work for you. Aditionally, ESLint will run over your submitted code in a PR. We will only review code if there are no linting errors.
+
 
 ## 🎈 Installation
 
