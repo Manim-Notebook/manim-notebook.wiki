@@ -15,6 +15,9 @@ To analyze your problem, we need a **log file** from you. Here is how to record 
 
 ## Windows Paste Patch
 
+> [!tip]
+> If you get the error message that the patch couldn't be applied, try to restart VSCode and see if that helps.
+
 If you're Windows, paste commands to terminals are specially handled. Unfortunately, this caused a bug, where you could not execute any IPython cell when we programatically send some commands to the terminal. Instead, the cell enters the multi-line mode and you cannot exit it programmatically. See [issue #18](https://github.com/Manim-Notebook/manim-notebook/issues/18) on our side, [this issue](https://github.com/ipython/ipython/issues/13054) on the IPython side and finally [this issue](https://github.com/prompt-toolkit/python-prompt-toolkit/issues/1894) on the prompt-toolkit side (which IPython makes use of).
 
 But we didn't want to exclude Windows users from our Manim Notebook extension. That's why we provide you with [this Python patch](https://github.com/prompt-toolkit/python-prompt-toolkit/issues/1894#issuecomment-2601043935) to fix the problem. When you start the extension, we try to install this patch in your `site-packages` directory (of your Python installation or your currently active virtual environment).
@@ -25,7 +28,3 @@ By doing so, the patch is executed whenever the Python interpreter is started. I
 - `__manim_notebook_windows_paste_patch.py`
 
 Just delete those to get rid of the patch (but keep in mind it will be reinstalled the next time you start our extension). If you encounter any issues with this patch, please let us know by creating a new issue.
-
-> [!tip]
-> If you get the error message that the patch couldn't be applied, try to restart VSCode and see if that helps.
-
