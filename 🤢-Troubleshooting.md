@@ -26,3 +26,6 @@ By doing so, the patch is executed whenever the Python interpreter is started. I
 
 Just delete those to get rid of the patch (but keep in mind it will be reinstalled the next time you start our extension). If you encounter any issues with this patch, please let us know by creating a new issue.
 
+> [!tip]
+> If you get the error message that the patch couldn't be applied, try to restart VSCode and see if that helps.
+
