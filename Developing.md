@@ -47,6 +47,7 @@ _Tip to speed up your testing workflow_: the moment you ran the tests via the de
 See the respective [VSCode extension publishing guide](https://code.visualstudio.com/api/working-with-extensions/publishing-extension). In summary,
 
 - Bump the version in `package.json`
+- `vsce package`
 - `vsce publish` (you might have to install the VSCode Extension Manager CLI via `npm install -g vsce`)
 
 Or also see [Auto-increment the extension version](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#autoincrement-the-extension-version), e.g. using `vsce publish minor` or `vsce publish 1.1.0` etc.
